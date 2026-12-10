@@ -1,0 +1,42 @@
+---
+import { PORTFOLIO_DATA } from '@/data/portfolio';
+import BashTerminal from '@/components/islands/BashTerminal';
+import BracketCard from '@/components/ui/BracketCard.astro';
+
+const { terminal } = PORTFOLIO_DATA;
+---
+
+<section id="terminal" class="border-b border-[#1E293B] bg-[#0B111E] scroll-mt-6">
+  <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+    <div class="grid gap-6 lg:grid-cols-12 lg:items-stretch">
+      <!-- Left: Interactive Bash Terminal -->
+      <div class="lg:col-span-7">
+        <BashTerminal client:visible title={terminal.title} lines={terminal.lines} />
+      </div>
+
+      <!-- Right: 3 Compact Stats + Role Tags -->
+      <div class="flex flex-col justify-between gap-4 lg:col-span-5">
+        <div class="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+          {terminal.stats.map((stat) => (
+            <BracketCard class="flex items-center justify-between rounded-2xl border border-[#1E293B] bg-[#111827] px-5 py-4">
+              <span class="font-display text-2xl font-extrabold text-blue-400 tabular-nums sm:text-3xl">
+                {stat.value}
+              </span>
+              <span class="font-mono text-xs text-slate-300">{stat.label}</span>
+            </BracketCard>
+          ))}
+        </div>
+
+        <BracketCard class="rounded-2xl border border-[#1E293B] bg-[#111827] p-4">
+          <div class="flex flex-wrap gap-2">
+            {terminal.tags.map((tag) => (
+              <span class="rounded-lg border border-blue-500/30 bg-blue-500/10 px-3 py-1 font-mono text-xs text-blue-300">
+                {tag}
+              </span>
+            ))}
+          </div>
+        </BracketCard>
+      </div>
+    </div>
+  </div>
+</section>

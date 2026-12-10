@@ -1,0 +1,47 @@
+---
+import '@fontsource-variable/plus-jakarta-sans';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/jetbrains-mono';
+import '@/styles/global.css';
+import { PORTFOLIO_DATA } from '@/data/portfolio';
+import SidebarRail from '@/components/islands/SidebarRail';
+import CursorFollower from '@/components/islands/CursorFollower';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = `${PORTFOLIO_DATA.profile.name} — Software Developer & QA Intern`,
+  description = PORTFOLIO_DATA.profile.subtitle,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="id" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0B111E" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen bg-[#0B111E] text-slate-50 antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-24 focus:z-50 focus:rounded-lg focus:border focus:border-blue-500 focus:bg-[#111827] focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:text-blue-300"
+    >
+      Lewati ke konten utama
+    </a>
+    <CursorFollower client:load />
+    <SidebarRail client:load />
+    <div class="pb-16 md:pb-0 md:pl-[72px]">
+      <slot />
+    </div>
+  </body>
+</html>

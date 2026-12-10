@@ -1,0 +1,22 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Footer from '@/components/layout/Footer.astro';
+import HeroSection from '@/components/sections/HeroSection.astro';
+import TerminalStatsSection from '@/components/sections/TerminalStatsSection.astro';
+import TechStackSection from '@/components/sections/TechStackSection.astro';
+import ProjectsSection from '@/components/sections/ProjectsSection.astro';
+import OrgHobbiesSection from '@/components/sections/OrgHobbiesSection.astro';
+import ContactSection from '@/components/sections/ContactSection.astro';
+---
+
+<BaseLayout>
+  <main id="main-content">
+    <HeroSection />
+    <TerminalStatsSection />
+    <TechStackSection />
+    <ProjectsSection />
+    <OrgHobbiesSection />
+    <ContactSection />
+  </main>
+  <Footer />
+</BaseLayout>

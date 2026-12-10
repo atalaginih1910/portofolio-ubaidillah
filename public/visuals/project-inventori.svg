@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0B0B0F" />
+  <path d="M0 96H800M0 192H800M0 288H800M0 384H800" stroke="#18181B" stroke-width="1" />
+  <path d="M160 0V480M320 0V480M480 0V480M640 0V480" stroke="#18181B" stroke-width="1" />
+
+  <rect x="82" y="54" width="224" height="372" rx="22" fill="#111114" stroke="#27272A" stroke-width="2" />
+  <rect x="100" y="78" width="188" height="28" rx="6" fill="#18181B" stroke="#27272A" />
+  <circle cx="116" cy="92" r="4" fill="#3B82F6" />
+  <rect x="128" y="88" width="96" height="8" rx="2" fill="#3F3F46" />
+  <rect x="100" y="122" width="188" height="64" rx="8" fill="#18181B" stroke="#3B82F6" stroke-opacity="0.5" />
+  <rect x="114" y="136" width="84" height="8" rx="2" fill="#FAFAFA" />
+  <rect x="114" y="152" width="130" height="6" rx="2" fill="#71717A" />
+  <rect x="114" y="166" width="52" height="10" rx="3" fill="#3B82F6" fill-opacity="0.25" />
+  <rect x="100" y="200" width="188" height="54" rx="8" fill="#18181B" stroke="#27272A" />
+  <rect x="114" y="214" width="70" height="8" rx="2" fill="#D4D4D8" />
+  <rect x="114" y="230" width="118" height="6" rx="2" fill="#71717A" />
+  <rect x="100" y="268" width="188" height="54" rx="8" fill="#18181B" stroke="#27272A" />
+  <rect x="114" y="282" width="94" height="8" rx="2" fill="#D4D4D8" />
+  <rect x="114" y="298" width="106" height="6" rx="2" fill="#71717A" />
+  <rect x="100" y="344" width="188" height="56" rx="10" fill="#3B82F6" fill-opacity="0.14" stroke="#3B82F6" />
+  <text x="194" y="377" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="13" font-weight="bold">HIVE LOCAL BOX · READY</text>
+
+  <path d="M306 180H392" stroke="#3B82F6" stroke-width="2" stroke-dasharray="5 5" />
+  <path d="M306 300H392" stroke="#52525B" stroke-width="2" />
+  <rect x="392" y="114" width="332" height="114" rx="12" fill="#111114" stroke="#27272A" stroke-width="1.5" />
+  <text x="416" y="146" fill="#60A5FA" font-family="monospace" font-size="12">OFFLINE-FIRST // FLUTTER + DART</text>
+  <rect x="416" y="164" width="132" height="40" rx="6" fill="#18181B" stroke="#27272A" />
+  <text x="482" y="189" text-anchor="middle" fill="#FAFAFA" font-family="monospace" font-size="12">Hive Box I/O</text>
+  <rect x="564" y="164" width="136" height="40" rx="6" fill="#18181B" stroke="#27272A" />
+  <text x="632" y="189" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="12">Zero-Signal Mode</text>
+
+  <rect x="392" y="256" width="332" height="114" rx="12" fill="#111114" stroke="#27272A" stroke-width="1.5" />
+  <text x="416" y="288" fill="#A1A1AA" font-family="monospace" font-size="12">TIM 4 ORANG // GIT COLLABORATION</text>
+  <circle cx="434" cy="326" r="14" fill="#18181B" stroke="#3B82F6" />
+  <circle cx="476" cy="326" r="14" fill="#18181B" stroke="#3F3F46" />
+  <circle cx="518" cy="326" r="14" fill="#18181B" stroke="#3F3F46" />
+  <circle cx="560" cy="326" r="14" fill="#18181B" stroke="#3F3F46" />
+  <text x="594" y="330" fill="#D4D4D8" font-family="monospace" font-size="12">4 Contributors</text>
+</svg>

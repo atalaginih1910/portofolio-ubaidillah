@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0B0B0F" />
+  <path d="M120 0V480M280 0V480M520 0V480M680 0V480" stroke="#18181B" stroke-width="1" />
+  <path d="M0 120H800M0 360H800" stroke="#18181B" stroke-width="1" />
+
+  <rect x="180" y="88" width="440" height="304" rx="16" fill="#111114" stroke="#27272A" stroke-width="1.5" />
+  <circle cx="400" cy="210" r="88" stroke="#27272A" stroke-dasharray="6 6" />
+  <path d="M400 132L464 252H428L400 198L372 252H336L400 132Z" fill="#FAFAFA" />
+  <path d="M366 252H434L448 278H352L366 252Z" fill="#3B82F6" />
+  <text x="400" y="328" text-anchor="middle" fill="#FAFAFA" font-family="sans-serif" font-size="22" font-weight="bold" letter-spacing="4">ATALAGI CORP</text>
+  <text x="400" y="354" text-anchor="middle" fill="#71717A" font-family="monospace" font-size="11">ATALAGI · ESEFTWO · COSSPALA</text>
+</svg>

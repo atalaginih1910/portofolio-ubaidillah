@@ -1,0 +1,23 @@
+---
+import { PORTFOLIO_DATA } from '@/data/portfolio';
+
+const { profile } = PORTFOLIO_DATA;
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-[#1E293B] bg-[#0B111E]">
+  <div class="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 font-mono text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+    <p>&copy; {year} {profile.name} · Magelang, Jawa Tengah</p>
+    <div class="flex flex-wrap items-center gap-5">
+      <a href={profile.contact.githubUrl} target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">
+        GitHub
+      </a>
+      <a href={profile.contact.linkedinUrl} target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">
+        LinkedIn
+      </a>
+      <a href={profile.contact.instagramUrl} target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">
+        Instagram
+      </a>
+    </div>
+  </div>
+</footer>

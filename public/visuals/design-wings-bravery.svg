@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0B0B0E" />
+  <rect x="110" y="54" width="580" height="372" rx="16" fill="#111114" stroke="#27272A" stroke-width="1.5" />
+  <!-- Stylized Wing Geometry -->
+  <path d="M400 296L210 156L266 144L384 232L400 296Z" fill="#18181B" stroke="#F59E0B" stroke-width="2" />
+  <path d="M400 296L590 156L534 144L416 232L400 296Z" fill="#18181B" stroke="#F59E0B" stroke-width="2" />
+  <path d="M400 278L276 196L320 188L392 240L400 278Z" fill="#F59E0B" fill-opacity="0.22" />
+  <path d="M400 278L524 196L480 188L408 240L400 278Z" fill="#F59E0B" fill-opacity="0.22" />
+  <text x="400" y="346" text-anchor="middle" fill="#FAFAFA" font-family="sans-serif" font-size="24" font-weight="800" letter-spacing="3">THE WINGS OF BRAVERY</text>
+  <text x="400" y="374" text-anchor="middle" fill="#A8A29E" font-family="monospace" font-size="12">ILLUSTRATION · APPAREL ARTWORK · STORYBOARD</text>
+</svg>

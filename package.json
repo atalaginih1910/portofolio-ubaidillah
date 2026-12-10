@@ -1,0 +1,43 @@
+{
+  "name": "portofolio-ubaidillah",
+  "version": "1.0.0",
+  "description": "Portofolio personal Ubaidillah Ata Aufa — Software Developer (Mobile & Web) & QA Intern",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atalaginih1910/portofolio-ubaidillah.git"
+  },
+  "keywords": [],
+  "author": "Ubaidillah Ata Aufa",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/atalaginih1910/portofolio-ubaidillah/issues"
+  },
+  "homepage": "https://github.com/atalaginih1910/portofolio-ubaidillah#readme",
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.0",
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3"
+  }
+}

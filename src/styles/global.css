@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-canvas: #0b111e;
+  --color-navy-card: #111827;
+  --color-navy-border: #1e293b;
+  --color-electric: #3b82f6;
+  --color-electric-soft: #60a5fa;
+}
+
+@layer base {
+  html {
+    background-color: #0b111e;
+    color: #f8fafc;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #0b111e;
+    color: #f8fafc;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: rgba(59, 130, 246, 0.32);
+    color: #f8fafc;
+  }
+}
+
+@media (pointer: fine) {
+  *,
+  *::before,
+  *::after {
+    cursor: none !important;
+  }
+}
+
+.bg-navy-grid {
+  background-image: radial-gradient(rgba(96, 165, 250, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes cursor-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.terminal-cursor {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: cursor-blink 1s steps(1) infinite;
+  }
+}
+
+/* Viewfinder Corner Brackets on Interactive Cards */
+.bracket-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.bracket-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  background-color: rgba(59, 130, 246, 0.05);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.bracket-corner {
+  position: absolute;
+  z-index: 20;
+  width: 0.75rem;
+  height: 0.75rem;
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bracket-tl {
+  top: 0.5rem;
+  left: 0.5rem;
+  transform: translate(-5px, -5px) scale(0.75);
+}
+
+.bracket-tr {
+  top: 0.5rem;
+  right: 0.5rem;
+  transform: translate(5px, -5px) scale(0.75);
+}
+
+.bracket-bl {
+  bottom: 0.5rem;
+  left: 0.5rem;
+  transform: translate(-5px, 5px) scale(0.75);
+}
+
+.bracket-br {
+  bottom: 0.5rem;
+  right: 0.5rem;
+  transform: translate(5px, 5px) scale(0.75);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bracket-card:hover::before,
+  .bracket-card:focus-visible::before {
+    opacity: 1;
+  }
+
+  .bracket-card:hover .bracket-corner,
+  .bracket-card:focus-visible .bracket-corner {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bracket-corner {
+    transform: none;
+    transition: opacity 0.15s ease;
+  }
+}
